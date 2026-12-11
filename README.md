@@ -6,7 +6,7 @@ A customer-support agent for a fictional online store (Brightwell Market, US and
 **Traces:** every conversation is traced in Langfuse (screenshot below)
 
 
-![Chat page](docs/chat.png)
+![Chat page](docs/chatbot.png)
 ![Langfuse trace](docs/trace.png)
 
 ## What it does
