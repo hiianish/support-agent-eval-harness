@@ -5,3 +5,10 @@ __pycache__/
 venv/
 results/
 .DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
