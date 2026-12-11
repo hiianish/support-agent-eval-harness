@@ -140,7 +140,7 @@ def get_session(session_id, customer_id):
     from src.agent.agent import Agent
 
     new_id = uuid.uuid4().hex
-    agent = Agent(customer_id, guardrails=True, session_id=new_id)
+    agent = Agent(customer_id, session_id=new_id)
     state.sessions[new_id] = Session(agent=agent, customer_id=customer_id)
     return new_id, state.sessions[new_id]
 
